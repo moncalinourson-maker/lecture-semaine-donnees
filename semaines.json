@@ -1,6 +1,6 @@
 {
   "format" : 1,
-  "miseAJour" : "2026-11-16",
+  "miseAJour" : "2026-11-23",
   "semaines" : [
     {
       "jours" : [
@@ -1849,6 +1849,258 @@
         "versetFin" : 21
       },
       "titre" : "Ézéchiel 25-26"
+    },
+    {
+      "jours" : [
+        {
+          "plage" : {
+            "chapitreDebut" : 27,
+            "chapitreFin" : 27,
+            "livre" : 26,
+            "versetDebut" : 1,
+            "versetFin" : 9
+          },
+          "versets" : 9
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 27,
+            "chapitreFin" : 27,
+            "livre" : 26,
+            "versetDebut" : 10,
+            "versetFin" : 16
+          },
+          "versets" : 7
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 27,
+            "chapitreFin" : 27,
+            "livre" : 26,
+            "versetDebut" : 17,
+            "versetFin" : 26
+          },
+          "versets" : 10
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 27,
+            "chapitreFin" : 27,
+            "livre" : 26,
+            "versetDebut" : 27,
+            "versetFin" : 36
+          },
+          "versets" : 10
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 28,
+            "chapitreFin" : 28,
+            "livre" : 26,
+            "versetDebut" : 1,
+            "versetFin" : 10
+          },
+          "versets" : 10
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 28,
+            "chapitreFin" : 28,
+            "livre" : 26,
+            "versetDebut" : 11,
+            "versetFin" : 18
+          },
+          "versets" : 8
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 28,
+            "chapitreFin" : 28,
+            "livre" : 26,
+            "versetDebut" : 19,
+            "versetFin" : 26
+          },
+          "versets" : 8
+        }
+      ],
+      "livre" : "Ézéchiel",
+      "lundi" : "2027-03-01",
+      "plage" : {
+        "chapitreDebut" : 27,
+        "chapitreFin" : 28,
+        "livre" : 26,
+        "versetDebut" : 1,
+        "versetFin" : 26
+      },
+      "titre" : "Ézéchiel 27-28"
+    },
+    {
+      "jours" : [
+        {
+          "plage" : {
+            "chapitreDebut" : 29,
+            "chapitreFin" : 29,
+            "livre" : 26,
+            "versetDebut" : 1,
+            "versetFin" : 5
+          },
+          "versets" : 5
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 29,
+            "chapitreFin" : 29,
+            "livre" : 26,
+            "versetDebut" : 6,
+            "versetFin" : 11
+          },
+          "versets" : 6
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 29,
+            "chapitreFin" : 29,
+            "livre" : 26,
+            "versetDebut" : 12,
+            "versetFin" : 16
+          },
+          "versets" : 5
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 29,
+            "chapitreFin" : 29,
+            "livre" : 26,
+            "versetDebut" : 17,
+            "versetFin" : 21
+          },
+          "versets" : 5
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 30,
+            "chapitreFin" : 30,
+            "livre" : 26,
+            "versetDebut" : 1,
+            "versetFin" : 9
+          },
+          "versets" : 9
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 30,
+            "chapitreFin" : 30,
+            "livre" : 26,
+            "versetDebut" : 10,
+            "versetFin" : 19
+          },
+          "versets" : 10
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 30,
+            "chapitreFin" : 30,
+            "livre" : 26,
+            "versetDebut" : 20,
+            "versetFin" : 26
+          },
+          "versets" : 7
+        }
+      ],
+      "livre" : "Ézéchiel",
+      "lundi" : "2027-03-08",
+      "plage" : {
+        "chapitreDebut" : 29,
+        "chapitreFin" : 30,
+        "livre" : 26,
+        "versetDebut" : 1,
+        "versetFin" : 26
+      },
+      "titre" : "Ézéchiel 29-30"
+    },
+    {
+      "jours" : [
+        {
+          "plage" : {
+            "chapitreDebut" : 31,
+            "chapitreFin" : 31,
+            "livre" : 26,
+            "versetDebut" : 1,
+            "versetFin" : 8
+          },
+          "versets" : 8
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 31,
+            "chapitreFin" : 31,
+            "livre" : 26,
+            "versetDebut" : 9,
+            "versetFin" : 14
+          },
+          "versets" : 6
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 31,
+            "chapitreFin" : 31,
+            "livre" : 26,
+            "versetDebut" : 15,
+            "versetFin" : 18
+          },
+          "versets" : 4
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 32,
+            "chapitreFin" : 32,
+            "livre" : 26,
+            "versetDebut" : 1,
+            "versetFin" : 9
+          },
+          "versets" : 9
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 32,
+            "chapitreFin" : 32,
+            "livre" : 26,
+            "versetDebut" : 10,
+            "versetFin" : 18
+          },
+          "versets" : 9
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 32,
+            "chapitreFin" : 32,
+            "livre" : 26,
+            "versetDebut" : 19,
+            "versetFin" : 25
+          },
+          "versets" : 7
+        },
+        {
+          "plage" : {
+            "chapitreDebut" : 32,
+            "chapitreFin" : 32,
+            "livre" : 26,
+            "versetDebut" : 26,
+            "versetFin" : 32
+          },
+          "versets" : 7
+        }
+      ],
+      "livre" : "Ézéchiel",
+      "lundi" : "2027-03-15",
+      "plage" : {
+        "chapitreDebut" : 31,
+        "chapitreFin" : 32,
+        "livre" : 26,
+        "versetDebut" : 1,
+        "versetFin" : 32
+      },
+      "titre" : "Ézéchiel 31-32"
     }
   ]
 }
